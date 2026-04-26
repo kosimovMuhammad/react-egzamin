@@ -1,0 +1,171 @@
+{
+  "nav": {
+    "home": "Home",
+    "careers": "Careers",
+    "about": "About",
+    "security": "Security",
+    "signup": "Sign Up",
+    "login": "Login"
+  },
+ "hero": {  
+  "badge": "No LLC Required, No Credit Check.",
+  "title1": "Welcome to YourBank",
+  "title2": "Empowering Your",
+  "titleHighlight": "Financial Journey",
+  "description": "At YourBank, our mission is to provide comprehensive banking solutions...",
+  "btnOpenAccount": "Open Account",
+  "monthlyIncome": "Monthly Income",
+  "yourTransactions": "Your Transactions",
+  "transactionLabel": "Transaction",
+  "moneyExchange": "Money Exchange",
+  "exchangeBtn": "Exchange",
+  "supportedCurrency": "Supported Currency"
+},
+  "products": {
+    "titleHighlight": "Products",
+    "title": "Our",
+    "description": "Discover a range of comprehensive and customizable banking products at YourBank.",
+    "forIndividuals": "For Individuals",
+    "forBusinesses": "For Businesses",
+    "checkingTitle": "Checking Accounts",
+    "checkingDesc": "Enjoy easy and convenient access to your funds with our range of checking account options.",
+    "savingsTitle": "Savings Accounts",
+    "savingsDesc": "Build your savings with our competitive interest rates and flexible savings account options.",
+    "loansTitle": "Loans and Mortgages",
+    "loansDesc": "Realize your dreams with our flexible loan and mortgage options tailored for you.",
+    "businessLoansTitle": "Business Loans",
+    "businessLoansDesc": "Expand your business with our specialized financial support and low interest rates."
+  },
+
+  "useCases": {
+    "title": "Use Cases",
+    "description": "At YourBank, we cater to the diverse needs of individuals and businesses alike, offering a wide range of financial solutions",
+    "forIndividuals": "For Individuals",
+    "indDesc": "For individuals, our mortgage services pave the way to homeownership, and our flexible personal loans provide vital support during various life milestones. We also prioritize retirement planning, ensuring a financially secure future for our customers",
+  
+      "stats": {
+      "p1": "78%", "s1":  "Secure Retirement Planning",
+      "p2": "63%", "s2": "Manageable Debt Consolidation",
+      "p3": "91%", "s3": "Reducing financial burdens"
+    },
+    "cards": {
+      "personal": "Managing Personal Finances",
+      "future": "Saving for the Future",
+      "home": "Homeownership",
+      "education": "Education Funding"
+    },
+    "btn": "Learn More"
+  },
+
+  "useCases2": {
+   "forIndividuals": "For Business",
+    "indDesc": "For businesses, we empower growth with working capital solutions that optimize cash flow, and our tailored financing options fuel business expansion.",
+    "stats": {
+      "p1": "65%", "s1": "Cash Flow Management",
+      "p2": "70%", "s2": "Drive Business Expansion",
+      "p3": "45%", "s3": "Streamline payroll processing"
+    },
+    "cards": {
+      "personal": "Startups and Entrepreneurs",
+      "future": "Cash Flow Management",
+      "home": "Business Expansion",
+      "education": "Payment Solutions"
+    },
+    "btn": "Learn More"
+  },
+  "features": {
+    "future":"Future",
+    "our": "Our",
+    "subtitle": "Experience a host of powerful features at YourBank, including seamless online banking, secure transactions, and personalized financial insights.",
+    "tabs": {
+      "online": "Online Banking",
+      "tools": "Financial Tools",
+      "support": "Customer Support"
+    },
+    "items": {
+      "1": { "title": "24/7 Account Access", "desc": "Enjoy the convenience of accessing your accounts anytime, anywhere through our secure platform." },
+      "2": { "title": "Mobile Banking App", "desc": "Stay connected to your finances on the go with our user-friendly mobile app." },
+      "3": { "title": "Secure Transactions", "desc": "Rest assured knowing that your transactions are protected by industry-leading security." },
+      "4": { "title": "Bill Pay and Transfers", "desc": "Save time and avoid late fees with our convenient bill pay and transfer services." }
+    }
+},
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Still have any questions? Contact our Team via support@yourbank.com",
+    "load_more": "Load All FAQ's",
+    "questions": {
+      "open_account": {
+        "title": "How do I open an account with YourBank?",
+        "answer": "Opening an account with YourBank is easy. Simply visit our website and click on the 'Open an Account' button. Follow the prompts, provide the required information, and complete the application process. If you have any questions or need assistance, our customer support team is available to help."
+      },
+      "loan_documents": {
+        "title": "What documents do I need to provide to apply for a loan?",
+        "answer": "The documents required for a loan application may vary depending on the type of loan you are applying for. Generally, you will need to provide identification documents (such as a passport or driver's license), proof of income (such as pay stubs or tax returns), and information about the collateral (if applicable). Our loan officers will guide you through the specific requirements during the application process."
+      },
+      "online_access": {
+        "title": "How can I access my accounts online?",
+        "answer": "Accessing your accounts online is simple and secure. Visit our website and click on the 'Login' button. Enter your username and password to access your accounts. If you haven't registered for online banking, click on the 'Enroll Now' button and follow the registration process. If you need assistance, our customer support team is available to guide you."
+      },
+      "security": {
+        "title": "Are my transactions and personal information secure?",
+        "answer": "At YourBank, we prioritize the security of your transactions and personal information. We employ industry-leading encryption and multi-factor authentication to ensure that your data is protected. Additionally, we regularly update our security measures to stay ahead of emerging threats. You can bank with confidence knowing that we have robust security systems in place."
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Our Testimonials",
+    "description": "Discover how YourBank has transformed lives with innovative digital solutions and personalized customer service. See why our clients trust us for a secure and prosperous financial journey",
+    "tabs": {
+      "individuals": "For Individuals",
+      "businesses": "For Businesses"
+    },
+    "items": [
+      {
+        "text": "YourBank has been my trusted financial partner for years. Their personalized service and innovative digital banking solutions have made managing my finances a breeze.",
+        "author": "Sara T"
+      },
+      {
+        "text": "I recently started my own business, and YourBank has been instrumental in helping me set up my business accounts and secure the financing I needed. Their expert guidance and tailored solutions have been invaluable.",
+        "author": "John D"
+      },
+      {
+        "text": "I love the convenience of YourBank's mobile banking app. It allows me to stay on top of my finances and make transactions on the go. The app is user-friendly and secure, giving me peace of mind.",
+        "author": "Emily G"
+      }
+    ]
+  },
+  "cta": {
+    "title_part1": "Start your financial journey with",
+    "title_highlight": "YourBank today!",
+    "description": "Ready to take control of your finances? Join YourBank now, and let us help you achieve your financial goals with our tailored solutions and exceptional customer service",
+    "button": "Open Account"
+  },
+  "footer": {
+    "nav": {
+      "home": "Home",
+      "careers": "Careers",
+      "about": "About",
+      "security": "Security"
+    },
+    "contact": {
+      "location": "Somewhere in the World"
+    },
+    "rights": "YourBank All Rights Reserved",
+    "links": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    }
+  },
+  
+  "transactions": {
+    "monthly_income": "Monthly Income",
+    "title": "Your Transactions",
+    "type": "Transaction",
+    "exchange_title": "Money Exchange",
+    "currency_inr": "Indian Rupees",
+    "currency_usd": "United States Dollar",
+    "button_exchange": "Exchange",
+    "supported_currency": "Supported Currency"
+  }
+}
+
