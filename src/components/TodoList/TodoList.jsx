@@ -12,7 +12,7 @@ import 'swiper/css/navigation';
 import { Pagination, Autoplay, Navigation } from 'swiper/modules';
 import TodoItem from "../TodoItem/TodoItem";
 import AddModal from "../AddModal/AddModal";
-import EditModal from "../EditModal/EditModal";
+import EditModal from "../editModal/editmodal";
 import { BASE_URL } from "../../config/config";
 
 export default function TodoList() {
